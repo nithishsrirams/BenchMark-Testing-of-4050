@@ -1,0 +1,10 @@
+^C:\USERS\NITHISH SRIRAM SRINI\MATXTRACT\BUILD-PROFILES\OPTIMIZED_SM89\CMAKEFILES\3D775677099CD137B86E00AB7BEAED42\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/NITHISH SRIRAM SRINI/MatXtract" "-BC:/Users/NITHISH SRIRAM SRINI/MatXtract/build-profiles/optimized_sm89" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/NITHISH SRIRAM SRINI/MatXtract/build-profiles/optimized_sm89/MatXtract.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

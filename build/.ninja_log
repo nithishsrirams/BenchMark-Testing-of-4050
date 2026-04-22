@@ -1,0 +1,7 @@
+# ninja log v7
+2	155	7984921388338469	CMakeFiles/matxtract.dir/src/main.cpp.obj	fcab6b6e7bd89de5
+9	1255	7984921274836340	CMakeFiles/matxtract.dir/src/kernels/extract.cu.obj	6671c494a168a75e
+15	1254	7984921274896918	CMakeFiles/matxtract.dir/src/kernels/transform.cu.obj	7b2d93103d95abdc
+22	2599	7984905934957451	CMakeFiles/matxtract.dir/src/profiling/nvtx_helpers.cu.obj	72fd7ddb95fd678e
+156	424	7984921389872533	CMakeFiles/matxtract.dir/cmake_device_link.obj	208940b4d55885c0
+424	604	7984921392558788	matxtract.exe	3159cd99741bb8c3

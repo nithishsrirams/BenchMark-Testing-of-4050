@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\NITHISH SRIRAM SRINI\MatXtract\build\4050\CMakeFiles\0c0dc470677dd71232b2a5a08db029ac\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{096096D7-94B0-34B2-854D-A41DBCF259B0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

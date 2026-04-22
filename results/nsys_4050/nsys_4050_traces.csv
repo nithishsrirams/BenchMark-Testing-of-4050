@@ -1,0 +1,21 @@
+matrix,mode,status,trace_file,returncode
+ash85.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\ash85_cruxBO.nsys-rep,0
+ash85.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\ash85_cruxML.nsys-rep,0
+west0479.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\west0479_cruxBO.nsys-rep,0
+west0479.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\west0479_cruxML.nsys-rep,0
+arc130.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\arc130_cruxBO.nsys-rep,0
+arc130.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\arc130_cruxML.nsys-rep,0
+bcsstk14.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\bcsstk14_cruxBO.nsys-rep,0
+bcsstk14.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\bcsstk14_cruxML.nsys-rep,0
+poisson3Da.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\poisson3Da_cruxBO.nsys-rep,0
+poisson3Da.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\poisson3Da_cruxML.nsys-rep,0
+s3rmt3m3.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\s3rmt3m3_cruxBO.nsys-rep,0
+s3rmt3m3.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\s3rmt3m3_cruxML.nsys-rep,0
+consph.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\consph_cruxBO.nsys-rep,0
+consph.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\consph_cruxML.nsys-rep,0
+rajat31.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\rajat31_cruxBO.nsys-rep,0
+rajat31.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\rajat31_cruxML.nsys-rep,0
+cop20k_A.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\cop20k_A_cruxBO.nsys-rep,0
+cop20k_A.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\cop20k_A_cruxML.nsys-rep,0
+cant.mtx,cruxBO,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\cant_cruxBO.nsys-rep,0
+cant.mtx,cruxML,ok,C:\Users\NITHISH SRIRAM SRINI\MatXtract\results\nsys_4050\cant_cruxML.nsys-rep,0

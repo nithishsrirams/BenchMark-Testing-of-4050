@@ -1,0 +1,10 @@
+^C:\USERS\NITHISH SRIRAM SRINI\MATXTRACT\BUILD-VS\CMAKEFILES\E09E326858267B9521F331921B93E351\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/NITHISH SRIRAM SRINI/MatXtract" "-BC:/Users/NITHISH SRIRAM SRINI/MatXtract/build-vs" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/NITHISH SRIRAM SRINI/MatXtract/build-vs/MatXtract.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
