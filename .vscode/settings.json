@@ -1,0 +1,15 @@
+﻿{
+    "cmake.cmakePath": "C:/Program Files/CMake/bin/cmake.exe",
+    "cmake.ninjaPath": "C:/Program Files/Microsoft Visual Studio/18/Insiders/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe",
+    "cmake.configureArgs": [
+        "-DCMAKE_CUDA_ARCHITECTURES=89",
+        "-DCMAKE_BUILD_TYPE=Release"
+    ],
+    "cmake.generator": "Ninja",
+    "files.associations": {
+        "*.cu": "cuda-cpp",
+        "*.cuh": "cuda-cpp"
+    },
+    "editor.formatOnSave": true,
+    "C_Cpp.default.compilerPath": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.0/bin/nvcc.exe"
+}

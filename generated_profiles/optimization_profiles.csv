@@ -1,0 +1,9 @@
+name,description,enable_kernel_fusion,max_register_count,shared_memory_layout,tc_block_height,precision_path,cuda_arch,extra_cmake_defines
+baseline_sm89,"Baseline 4050/Ada build, no extra tuning",False,,default,64,fp16,89,
+fused_kernels,Enable kernel fusion for hot-path reduction,True,,default,64,fp16,89,
+register_limited_64,Apply register-count limit to reduce pressure,False,64,default,64,fp16,89,
+sharedmem_relayout,Use alternate shared-memory layout,False,,relayout_v2,64,fp16,89,
+tc_block_optimized,Tune Tensor Core block height for hot kernels,False,,default,128,fp16,89,
+blackwell_fp8,Blackwell-style lower precision path (FP8),False,,default,64,fp8,100,
+blackwell_fp4,Blackwell-style lower precision path (FP4),False,,default,64,fp4,100,
+blackwell_fused_fp8_tuned,Fused kernels + FP8 + larger TC block height,True,,default,128,fp8,100,

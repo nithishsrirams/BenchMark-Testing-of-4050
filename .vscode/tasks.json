@@ -1,0 +1,68 @@
+﻿{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake Configure",
+            "type": "shell",
+            "command": "cmd.exe",
+            "args": [
+                "/c",
+                "\"C:/Program Files/Microsoft Visual Studio/18/Insiders/Common7/Tools/VsDevCmd.bat\" -arch=x64 -host_arch=x64 && \"C:/Program Files/CMake/bin/cmake.exe\" -S \"${workspaceFolder}\" -B \"${workspaceFolder}/build\" -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=89"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Ninja Build",
+            "type": "shell",
+            "command": "cmd.exe",
+            "args": [
+                "/c",
+                "\"C:/Program Files/Microsoft Visual Studio/18/Insiders/Common7/Tools/VsDevCmd.bat\" -arch=x64 -host_arch=x64 && \"C:/Program Files/Microsoft Visual Studio/18/Insiders/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe\" -C \"${workspaceFolder}/build\" -j8"
+            ],
+            "group": { "kind": "build", "isDefault": true },
+            "dependsOn": "CMake Configure"
+        },
+        {
+            "label": "Run Nsight Systems",
+            "type": "shell",
+            "command": "C:/Program Files/NVIDIA Corporation/Nsight Systems 2025.6.3/target-windows-x64/nsys.exe",
+            "args": [
+                "profile",
+                "--trace=cuda,nvtx,wddm",
+                "--output=${workspaceFolder}/results/trace_${input:matrixSize}",
+                "--force-overwrite=true",
+                "${workspaceFolder}/build/matxtract.exe",
+                "--size", "${input:matrixSize}",
+                "--iters", "10"
+            ],
+            "group": "test"
+        },
+        {
+            "label": "Run matxtract (quick)",
+            "type": "shell",
+            "command": "${workspaceFolder}/build/matxtract.exe",
+            "args": [
+                "--size", "${input:matrixSize}",
+                "--iters", "10"
+            ],
+            "group": "test"
+        },
+        {
+            "label": "Build + Run Nsight Systems",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "Ninja Build",
+                "Run Nsight Systems"
+            ],
+            "group": "test"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "matrixSize",
+            "type": "promptString",
+            "description": "Matrix size (e.g. 2048)",
+            "default": "2048"
+        }
+    ]
+}

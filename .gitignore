@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+build-*/
+build-profiles/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.tlog
+
+# Local tools/installers
+tools/
+
+# Downloaded datasets and archives
+data/
+*.tar.gz
+*.mtx
+
+# Profiling and generated result artifacts
+results/
+*.nsys-rep
+*.ncu-rep
+*.qdstrm
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
